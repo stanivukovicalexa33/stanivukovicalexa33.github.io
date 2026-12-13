@@ -1,0 +1,61 @@
+# Preusmeravanja sa adresa starog sajta g3t.rs (engleski u korenu, srpski pod /sr/) na nove stranice.
+# Format Cloudflare Pages / Netlify: stara-adresa nova-adresa kod. Prvo poklapanje važi.
+# Stara engleska početna je bila /, a to je sada srpska početna; jezik se menja u zaglavlju.
+
+/sr      /  301
+/sr/     /  301
+/about  /en/about/  301
+/sr/about  /o-nama/  301
+/about/  /en/about/  301
+/sr/about/  /o-nama/  301
+/solutions  /en/solutions/  301
+/sr/solutions  /resenja/  301
+/solutions/  /en/solutions/  301
+/sr/solutions/  /resenja/  301
+/solutions-ai  /en/solutions/ai/  301
+/sr/solutions-ai  /resenja/ai/  301
+/solutions-ai/  /en/solutions/ai/  301
+/sr/solutions-ai/  /resenja/ai/  301
+/solutions-smart-energy  /en/solutions/smart-energy/  301
+/sr/solutions-smart-energy  /resenja/pametna-energetika/  301
+/solutions-smart-energy/  /en/solutions/smart-energy/  301
+/sr/solutions-smart-energy/  /resenja/pametna-energetika/  301
+/solutions-environmental-intelligence  /en/solutions/environmental-intelligence/  301
+/sr/solutions-environmental-intelligence  /resenja/zivotna-sredina/  301
+/solutions-environmental-intelligence/  /en/solutions/environmental-intelligence/  301
+/sr/solutions-environmental-intelligence/  /resenja/zivotna-sredina/  301
+/solutions-smart-mobility  /en/solutions/smart-mobility/  301
+/sr/solutions-smart-mobility  /resenja/mobilnost/  301
+/solutions-smart-mobility/  /en/solutions/smart-mobility/  301
+/sr/solutions-smart-mobility/  /resenja/mobilnost/  301
+/solutions-iot-connected-systems  /en/solutions/iot/  301
+/sr/solutions-iot-connected-systems  /resenja/iot/  301
+/solutions-iot-connected-systems/  /en/solutions/iot/  301
+/sr/solutions-iot-connected-systems/  /resenja/iot/  301
+/solutions-custom-software  /en/solutions/custom-software/  301
+/sr/solutions-custom-software  /resenja/softver-po-meri/  301
+/solutions-custom-software/  /en/solutions/custom-software/  301
+/sr/solutions-custom-software/  /resenja/softver-po-meri/  301
+/ai-innovation  /en/ai-innovation/  301
+/sr/ai-innovation  /ai-i-inovacije/  301
+/ai-innovation/  /en/ai-innovation/  301
+/sr/ai-innovation/  /ai-i-inovacije/  301
+/projects  /en/projects/  301
+/sr/projects  /projekti/  301
+/projects/  /en/projects/  301
+/sr/projects/  /projekti/  301
+/contact  /en/contact/  301
+/sr/contact  /kontakt/  301
+/contact/  /en/contact/  301
+/sr/contact/  /kontakt/  301
+/privacy  /en/privacy-policy/  301
+/sr/privacy  /politika-privatnosti/  301
+/privacy/  /en/privacy-policy/  301
+/sr/privacy/  /politika-privatnosti/  301
+/cookie-policy  /en/cookie-policy/  301
+/sr/cookie-policy  /politika-kolacica/  301
+/cookie-policy/  /en/cookie-policy/  301
+/sr/cookie-policy/  /politika-kolacica/  301
+
+# ostale stare srpske adrese vode na početnu
+/sr/*  /  301

@@ -1,0 +1,1 @@
+function e(e,t){if(!e)return;let n=Array.from(e.querySelectorAll(`[data-stp-i]`)),r=n.length;if(!r)return;let i=Math.max(0,Math.min(r,t)),a=Math.min(r-1,Math.floor(i)),o=i>=r;e.classList.toggle(`fin`,o),n.forEach((e,t)=>{e.classList.toggle(`done`,o||t<a),e.classList.toggle(`on`,!o&&t===a),t===a&&e.style.setProperty(`--f`,o?`1`:(i-a).toFixed(3))})}export{e as t};

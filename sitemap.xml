@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://testg3t.com/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/o-nama/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/o-nama/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/o-nama/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/o-nama/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/resenja/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/solutions/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/resenja/ai/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/ai/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/solutions/ai/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/ai/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/resenja/pametna-energetika/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/pametna-energetika/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/smart-energy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/pametna-energetika/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/solutions/smart-energy/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/pametna-energetika/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/smart-energy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/pametna-energetika/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/resenja/zivotna-sredina/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/zivotna-sredina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/environmental-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/zivotna-sredina/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/solutions/environmental-intelligence/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/zivotna-sredina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/environmental-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/zivotna-sredina/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/resenja/mobilnost/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/mobilnost/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/smart-mobility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/mobilnost/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/solutions/smart-mobility/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/mobilnost/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/smart-mobility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/mobilnost/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/resenja/iot/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/iot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/iot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/iot/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/solutions/iot/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/iot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/iot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/iot/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/resenja/softver-po-meri/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/softver-po-meri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/custom-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/softver-po-meri/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/solutions/custom-software/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/resenja/softver-po-meri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/solutions/custom-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/resenja/softver-po-meri/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/ai-i-inovacije/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/ai-i-inovacije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/ai-innovation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/ai-i-inovacije/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/ai-innovation/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/ai-i-inovacije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/ai-innovation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/ai-i-inovacije/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/projekti/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/projekti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/projekti/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/projekti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/projekti/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/kontakt/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/kontakt/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/politika-privatnosti/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/politika-privatnosti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/politika-privatnosti/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/politika-privatnosti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/politika-privatnosti/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/politika-kolacica/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/politika-kolacica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/cookie-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/politika-kolacica/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://testg3t.com/en/cookie-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://testg3t.com/politika-kolacica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://testg3t.com/en/cookie-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://testg3t.com/politika-kolacica/"/>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+  </url>
+</urlset>

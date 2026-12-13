@@ -1,0 +1,3 @@
+# Test verzija sajta G3T. Pravi sajt je https://g3t.rs
+User-agent: *
+Disallow: /

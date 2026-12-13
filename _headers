@@ -1,0 +1,14 @@
+# Zaglavlja odgovora (Cloudflare Pages / Netlify).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000
+
+# fajlovi iz build-a imaju otisak sadržaja u imenu, pa smeju da se čuvaju godinu dana
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/og/*
+  Cache-Control: public, max-age=86400
